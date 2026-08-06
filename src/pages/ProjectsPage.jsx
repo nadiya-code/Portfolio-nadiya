@@ -21,6 +21,13 @@ function ProjectsPage() {
       demoLink: 'https://quoteverser.netlify.app/',
       githubLink: 'https://github.com/nadiya-code/quote-generator.git'
     },
+    {
+      title: 'EduNova | Learn Future Skills Online',
+      description: 'A responsive e-learning web application designed to host and stream modern tech courses. Built with a focus on intuitive UI/UX, interactive course navigation, and seamless performance using HTML, CSS, Tailwind CSS, and JavaScript',
+      techStack: ['JavaScript', 'Tailwind CSS','React'],
+      demoLink: 'https://edunov.netlify.app/',
+      githubLink: 'https://github.com/nadiya-code/web',
+    },
   ];
 
   return (
