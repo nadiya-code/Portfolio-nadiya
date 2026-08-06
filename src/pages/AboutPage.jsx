@@ -26,7 +26,7 @@ function AboutPage() {
     {
       icon: Trophy,
       title: 'LeetCode Champion',
-      metric: '100+',
+      metric: '250+',
       description: 'Problems solved across data structures, algorithms, and system design challenges'
     },
     {
@@ -38,7 +38,7 @@ function AboutPage() {
     {
       icon: Target,
       title: 'Project Completion',
-      metric: '2 projects',
+      metric: '4 projects',
       description: 'Successfully delivered full-stack and ML projects from concept to deployment'
     }
   ];
@@ -71,7 +71,7 @@ function AboutPage() {
 
                 <div className="prose prose-lg max-w-none">
                   <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                    I'm currently in my 3rd year of B.Tech, specializing in artificial intelligence
+                    I'm currently in my 4rd year of B.Tech, specializing in artificial intelligence
                     and machine learning. My passion lies in building intelligent applications that
                     bridge the gap between complex algorithms and user-friendly interfaces.
                   </p>
