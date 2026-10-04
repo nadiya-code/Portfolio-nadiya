@@ -26,7 +26,7 @@ function AboutPage() {
     {
       icon: Trophy,
       title: 'LeetCode Champion',
-      metric: '250+',
+      metric: '350+',
       description: 'Problems solved across data structures, algorithms, and system design challenges'
     },
     {
@@ -38,7 +38,7 @@ function AboutPage() {
     {
       icon: Target,
       title: 'Project Completion',
-      metric: '4 projects',
+      metric: '5 projects',
       description: 'Successfully delivered full-stack and ML projects from concept to deployment'
     }
   ];
