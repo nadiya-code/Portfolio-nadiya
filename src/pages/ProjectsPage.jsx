@@ -8,6 +8,22 @@ import ProjectCard from '@/components/ProjectCard.jsx';
 function ProjectsPage() {
   const projects = [
     {
+      title: 'Interview-OS-AI',
+      description:
+      'A full-stack AI-powered interview preparation platform designed to help students prepare for technical interviews in one place. It covers DSA, core CS subjects, aptitude, technical skills, and AI based mock interviews with a structured and interactive learning experience.',
+      techStack: [
+        'React.js',
+        'Node.js',
+        'Express.js',
+        'MongoDB',
+        'JavaScript',
+        'Tailwind CSS',
+        'AI'
+      ],
+      demoLink: 'PROJECT_LINK',
+      githubLink: 'GITHUB_REPOSITORY_LINK',
+    },
+    {
       title: 'Spam Message Detection',
       description: 'Machine learning-based spam detection system using natural language processing techniques. Trained on diverse datasets to accurately classify messages with high precision and recall rates.',
       techStack: ['Python', 'NLP', 'scikit-learn', 'Pandas', 'NLTK'],
