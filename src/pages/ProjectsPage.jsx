@@ -38,7 +38,7 @@ function ProjectsPage() {
         'Tailwind CSS',
         'AI'
       ],
-      demoLink: '#',
+      demoLink: 'https://interview-os-ai-rosy.vercel.app/',
       githubLink: 'https://github.com/nadiya-code/Interview-Os-ai'
     },
     {
